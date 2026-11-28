@@ -37,7 +37,7 @@ Tested on 18,781 Linux kernel symbols (`uint32_t` keys) with 1,000,000 random lo
 
 int main(int argc, char **argv)
 {
-    // Default configuration: 8+4+8+5 bits branching
+    // The configuration from test example: 8+4+8+5 bits branching
     HashTree<uint32_t, std::string, uint32_t, 8, 4, 8, 5, 1, 1, 1, 1, 1, 1, 1> tree;
     
     tree[0x1000] = "init";
