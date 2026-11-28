@@ -1,0 +1,18 @@
+# Build artifacts
+obj/
+*.o
+*.obj
+*.exe
+hashtree_test
+
+# Logs
+*.log
+test_output.txt
+*.diff
+*.rej
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
